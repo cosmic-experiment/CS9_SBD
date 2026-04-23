@@ -3,8 +3,20 @@
 
 <head>
   <meta charset="UTF-8" />
-  <link rel="icon" type="image/png" href="/src/assets/logo.png" />
+  <link rel="icon" type="image/png" href="/logo.png" />
+  <link rel="stylesheet" href="/src/style.css" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="title" content="Blue Bird - Save Your Journey" />
+  <meta name="description"
+    content="Blue Bird is delivering the best public transportation services including taxi, car rental, and shuttle services." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://cs9-sbd.alamsyah.net/" />
+  <meta property="og:title" content="Blue Bird - Save Your Journey" />
+  <meta property="og:description"
+    content="Blue Bird is delivering the best public transportation services including taxi, car rental, and shuttle services." />
+  <meta property="og:image" content="https://cs9-sbd.alamsyah.net/blue-bird.jpg" />
+
+  <meta name="theme-color" content="#1e3a8a" />
   <title>CS9 Blue Bird - Mohamad Rizky Alamsyah</title>
 </head>
 
@@ -13,7 +25,7 @@
   <header class="border-b shadow-sm">
     <nav class="container mx-auto flex items-center justify-between py-4 px-6 mt-2">
       <div class="flex items-center gap-3">
-        <img src="/src/assets/logo.png" width="50" height="50" alt="logo" class="object-contain">
+        <img src="/logo.png" width="50" height="50" alt="logo" class="object-contain">
         <p class="font-bold text-xl text-blue-900 hidden md:block">Blue Bird</p>
       </div>
       <ul class="hidden sm:flex flex-1 justify-center items-center gap-8 text-blue-600 uppercase text-sm font-semibold">
@@ -55,7 +67,7 @@
       </div>
 
       <div class="flex-1 w-full">
-        <img src="/src/assets/blue-bird.jpg" alt="Blue Bird" class="rounded-2xl shadow-2xl w-full object-cover h-100">
+        <img src="/blue-bird.jpg" alt="Blue Bird" class="rounded-2xl shadow-2xl w-full object-cover h-[400px]">
       </div>
 
     </div>
@@ -215,7 +227,7 @@
       </div>
     </div>
   </footer>
-<script>
+  <script>
     document.addEventListener('DOMContentLoaded', () => {
       const slider = document.getElementById('slider');
       const prevBtn = document.getElementById('prevBtn');
@@ -229,29 +241,29 @@
               behavior: 'smooth'
             });
           } else {
-            slider.scrollBy({ 
-              left: -250, 
-              behavior: 'smooth' 
+            slider.scrollBy({
+              left: -250,
+              behavior: 'smooth'
             });
           }
         });
 
         nextBtn.addEventListener('click', () => {
           const maxScrollLeft = slider.scrollWidth - slider.clientWidth;
-          
+
           if (Math.ceil(slider.scrollLeft) >= maxScrollLeft) {
             slider.scrollTo({
               left: 0,
               behavior: 'smooth'
             });
           } else {
-            slider.scrollBy({ 
-              left: 250, 
-              behavior: 'smooth' 
+            slider.scrollBy({
+              left: 250,
+              behavior: 'smooth'
             });
           }
         });
-        
+
       }
     });
   </script>
