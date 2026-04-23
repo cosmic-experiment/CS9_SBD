@@ -22,12 +22,12 @@
         <li class="cursor-pointer hover:text-blue-800 transition">Promo</li>
         <li class="cursor-pointer hover:text-blue-800 transition">Contact Us</li>
       </ul>
-      <ul class="flex gap-3 ml-4 justify-end">
+      <div class="flex gap-3 ml-4 justify-end">
         <button type="button"
           class="bg-blue-600 hover:bg-blue-700 text-white uppercase rounded-md px-6 py-2 transition shadow-md">Login</button>
         <button type="button"
           class="bg-red-600 hover:bg-red-700 text-white uppercase rounded-md px-6 py-2 transition shadow-md">SignUp</button>
-      </ul>
+      </div>
     </nav>
   </header>
   <section class="bg-blue-50 py-16 md:py-24">
@@ -45,8 +45,9 @@
           <a href="#"
             class="bg-blue-600 hover:bg-blue-700 text-white text-center font-semibold py-4 px-8 rounded-lg shadow-lg transition duration-300">Book
             a Ride Now</a>
-            <a href="#"
-            class="bg-white border-2 border-blue-600 text-blue-600 hover:bg-blue-50 text-center font-semibold py-4 px-8 rounded-lg transition duration-300">Rent a Driver</a>
+          <a href="#"
+            class="bg-white border-2 border-blue-600 text-blue-600 hover:bg-blue-50 text-center font-semibold py-4 px-8 rounded-lg transition duration-300">Rent
+            a Driver</a>
           <a href="#"
             class="bg-white border-2 border-blue-600 text-blue-600 hover:bg-blue-50 text-center font-semibold py-4 px-8 rounded-lg transition duration-300">Learn
             More</a>
@@ -54,12 +55,134 @@
       </div>
 
       <div class="flex-1 w-full">
-        <img src="/src/assets/blue-bird.jpg" alt="Blue Bird"
-          class="rounded-2xl shadow-2xl w-full object-cover h-100">
+        <img src="/src/assets/blue-bird.jpg" alt="Blue Bird" class="rounded-2xl shadow-2xl w-full object-cover h-100">
       </div>
 
     </div>
   </section>
+  <section class="bg-white py-16 md:py-24 font-google-sans border-t border-gray-100">
+    <div class="container mx-auto px-4 sm:px-6">
+      
+      <div class="text-center mb-10">
+        <h2 class="text-3xl md:text-4xl font-extrabold text-blue-900">Explore Our Services</h2>
+        <p class="text-gray-500 mt-3 text-lg">Discover a variety of solutions tailored for your needs.</p>
+      </div>
+
+      <div class="max-w-6xl mx-auto bg-white rounded-2xl shadow-lg border border-gray-50 flex items-center p-2">
+        
+        <button class="hidden md:flex p-4 text-blue-700 hover:text-blue-900 hover:bg-blue-50/50 transition">
+          <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"></path>
+          </svg>
+        </button>
+
+        <div class="flex-1 flex overflow-x-auto snap-x snap-mandatory divide-x divide-gray-100 [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]">
+          
+          <div class="flex flex-col items-center justify-center min-w-40 md:min-w-45 flex-1 py-10 px-4 snap-center cursor-pointer group hover:bg-blue-50/50 transition">
+            <p class="text-base md:text-lg font-bold text-gray-600 text-center leading-tight group-hover:text-blue-700 transition-colors">Advertising<br>Solution</p>
+          </div>
+
+          <div class="flex flex-col items-center justify-center min-w-40 md:min-w-45 flex-1 py-10 px-4 snap-center cursor-pointer group hover:bg-blue-50/50 transition">
+            <p class="text-base md:text-lg font-bold text-gray-600 text-center leading-tight group-hover:text-blue-700 transition-colors">Bluebird<br>Send</p>
+          </div>
+
+          <div class="flex flex-col items-center justify-center min-w-40 md:min-w-45 flex-1 py-10 px-4 snap-center cursor-pointer group hover:bg-blue-50/50 transition">
+            <p class="text-base md:text-lg font-bold text-gray-600 text-center leading-tight group-hover:text-blue-700 transition-colors">Corporate<br>Solution</p>
+          </div>
+
+          <div class="flex flex-col items-center justify-center min-w-40 md:min-w-45 flex-1 py-10 px-4 snap-center cursor-pointer group hover:bg-blue-50/50 transition">
+            <p class="text-base md:text-lg font-bold text-gray-600 text-center leading-tight group-hover:text-blue-700 transition-colors">Hotel &<br>Resort</p>
+          </div>
+
+          <div class="flex flex-col items-center justify-center min-w-40 md:min-w-45 flex-1 py-10 px-4 snap-center cursor-pointer group hover:bg-blue-50/50 transition">
+            <p class="text-base md:text-lg font-bold text-gray-600 text-center leading-tight group-hover:text-blue-700 transition-colors">Caready</p>
+          </div>
+
+        </div>
+
+        <button class="hidden md:flex p-4 text-blue-700 hover:text-blue-900 hover:bg-blue-50/50 transition">
+          <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"></path>
+          </svg>
+        </button>
+
+      </div>
+    </div>
+  </section>
+  <footer class="bg-indigo-900 text-white pt-16 pb-6 font-google-sans">
+    <div class="container mx-auto px-6">
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center gap-2 mb-2">
+            <span class="text-2xl font-bold tracking-wide">Blue Fleet</span>
+          </div>
+
+          <div>
+            <h4 class="font-bold text-lg mb-2">Head Office</h4>
+            <p class="text-indigo-200 text-sm leading-relaxed">
+              Jl. Sudirman No. 123,<br>
+              Jakarta Pusat, 10220<br>
+              Indonesia
+            </p>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="text-xl font-bold mb-6 border-b border-indigo-700 pb-2 inline-block">Company</h4>
+          <ul class="flex flex-col gap-3 text-indigo-200 text-sm">
+            <li><a href="#" class="hover:text-white transition">About Us</a></li>
+            <li><a href="#" class="hover:text-white transition">Vision & Mission</a></li>
+            <li><a href="#" class="hover:text-white transition">Career Opportunities</a></li>
+            <li><a href="#" class="hover:text-white transition">Latest News & Blog</a></li>
+            <li><a href="#" class="hover:text-white transition">Terms & Conditions</a></li>
+            <li><a href="#" class="hover:text-white transition">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-xl font-bold mb-6 border-b border-indigo-700 pb-2 inline-block">Our Services</h4>
+          <ul class="flex flex-col gap-3 text-indigo-200 text-sm">
+            <li><a href="#" class="hover:text-white transition">Regular Taxi</a></li>
+            <li><a href="#" class="hover:text-white transition">Premium Fleet</a></li>
+            <li><a href="#" class="hover:text-white transition">Corporate Rental</a></li>
+            <li><a href="#" class="hover:text-white transition">Airport Shuttle</a></li>
+            <li><a href="#" class="hover:text-white transition">Logistics & Delivery</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-xl font-bold mb-6 border-b border-indigo-700 pb-2 inline-block">Get The App</h4>
+          <p class="text-indigo-200 text-sm mb-4">Download our app here.</p>
+          <div class="flex flex-col gap-3">
+            <a href="#"
+              class="flex items-center gap-3 bg-indigo-950 border border-indigo-700 hover:bg-indigo-800 transition rounded-lg px-4 py-2 w-48">
+              <div class="text-xs text-left">
+                <span class="block text-indigo-300">GET IT ON</span>
+                <span class="block font-bold text-white text-sm">Google Play</span>
+              </div>
+            </a>
+            <a href="#"
+              class="flex items-center gap-3 bg-indigo-950 border border-indigo-700 hover:bg-indigo-800 transition rounded-lg px-4 py-2 w-48">
+              <div class="text-xs text-left">
+                <span class="block text-indigo-300">Download on the</span>
+                <span class="block font-bold text-white text-sm">App Store</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="bg-indigo-600 py-4 mt-8">
+      <div
+        class="container mx-auto px-6 text-center md:text-left text-sm text-indigo-100 flex flex-col md:flex-row justify-between items-center">
+        <p>&copy; 2026 Blue Fleet Transportation. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
 </body>
 
 </html>
