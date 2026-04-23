@@ -215,7 +215,7 @@
       </div>
     </div>
   </footer>
-  <script>
+<script>
     document.addEventListener('DOMContentLoaded', () => {
       const slider = document.getElementById('slider');
       const prevBtn = document.getElementById('prevBtn');
@@ -223,17 +223,33 @@
 
       if (slider && prevBtn && nextBtn) {
         prevBtn.addEventListener('click', () => {
-          slider.scrollBy({ 
-            left: -250,
-            behavior: 'smooth' 
-          });
+          if (slider.scrollLeft <= 0) {
+            slider.scrollTo({
+              left: slider.scrollWidth,
+              behavior: 'smooth'
+            });
+          } else {
+            slider.scrollBy({ 
+              left: -250, 
+              behavior: 'smooth' 
+            });
+          }
         });
 
         nextBtn.addEventListener('click', () => {
-          slider.scrollBy({ 
-            left: 250,
-            behavior: 'smooth' 
-          });
+          const maxScrollLeft = slider.scrollWidth - slider.clientWidth;
+          
+          if (Math.ceil(slider.scrollLeft) >= maxScrollLeft) {
+            slider.scrollTo({
+              left: 0,
+              behavior: 'smooth'
+            });
+          } else {
+            slider.scrollBy({ 
+              left: 250, 
+              behavior: 'smooth' 
+            });
+          }
         });
         
       }
